@@ -1,0 +1,6 @@
+interface:
+  display_name: "Research Handcraft"
+  short_description: "Research judgment, manuscript arguments and figure evidence logic"
+
+policy:
+  allow_implicit_invocation: true

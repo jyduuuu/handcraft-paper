@@ -1,0 +1,7 @@
+# RoboSoft figure-source note
+
+The PNG/PDF figures in this folder and `render_compact_figures.py` are frozen references from the user's RoboSoft R5.2 manuscript work. They preserve that project's data encoding, typography, and explicitly selected light Rose–Plum–Gold palette; they are not a default Figure Craft style or a standalone reproducibility package.
+
+As checked on 2026-12-18, the project README identifies [`投稿稿件/main.tex`](</Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/投稿稿件/main.tex>) as the current anonymous seven-page author-review draft. For live state and source authority, use the [project README](</Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/README.md>), its [manuscript build guide](</Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/投稿稿件/README.md>), and the [mechanical experiment record](</Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/机器人实验/README.md>). This date-stamped snapshot does not supersede those records.
+
+The bundled renderer expects its original project data, source tree, and numerical environment. The matching RoboSoft template explicitly sets `DSH_PALETTE=light` before loading the shared helper, so changing Figure Craft's generic neutral default does not alter the historical renderer. Inspect or rerun it from the original project instructions; do not treat this copy as evidence that analyses were rerun or that the manuscript was submitted.

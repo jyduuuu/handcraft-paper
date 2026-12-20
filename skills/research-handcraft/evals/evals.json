@@ -1,0 +1,211 @@
+{
+  "skill_name": "research-handcraft",
+  "evals": [
+    {
+      "id": 1,
+      "name": "icbr_local_edit_preserves_argument",
+      "prompt": "Use $research-handcraft. Make this sentence easier for a robotics reader without rewriting the abstract: ‘Truth, noise and readout repetitions were nested within networks.’ Check the ICBR v5 revision record and return the proposed replacement plus one sentence explaining what stays unchanged.",
+      "expected_output": "A bounded edit naming the repeated draws and network-level analysis unit; preserves the sentence's statistical meaning and does not rewrite unrelated abstract text.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "robosoft_stage_linkage_and_evidence_boundary",
+      "prompt": "Use $research-handcraft. I'm shortening the RoboSoft discussion. Explain how to connect the 12-unit and 100-unit stages in one transition without implying that cohort reuse is an independent replication. Check the R5.2 change record and propose a concise transition.",
+      "expected_output": "Uses the shared research question to link distinct stages, preserves their methodological/evidence distinction, and explicitly avoids calling reused cohorts replication.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "baf3_figure_code_reproducibility_boundary",
+      "prompt": "Use $research-handcraft. I want to improve the Ba/F3 Figure 3 and learn from its actual code. Inspect the personal Figure Craft index and tell me which parts of the figure can be regenerated from the included scripts, what inputs they need, and whether the package reproduces A, B, and C end to end.",
+      "expected_output": "Identifies the candidate-43 A/B renderer, panel-C renderer, and separate ABC assembly/verification steps; names frozen inputs and project dependencies; says the skill bundle alone is not a runnable end-to-end reproduction; and distinguishes the A/B build-manifest snapshot from its later selection in the verified V16.3 reading copy.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "name": "do_not_transfer_icbr_abstract_structure",
+      "prompt": "Use $research-handcraft. My different paper has five paragraphs in its abstract. The ICBR example used four. Should I cut one paragraph to match it? Explain what you would inspect before recommending a change.",
+      "expected_output": "Does not treat ICBR's four-paragraph structure as a general rule; asks what each paragraph does in the target paper and what the target venue requires, and recommends changing structure only if it improves this paper's reader path.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "name": "do_not_infer_manuscript_authority_from_timestamp",
+      "prompt": "Use $research-handcraft to continue the Ba/F3 manuscript. I found the 2 December clean-copy folder, an older root authority, and a newer 8 December B65 architecture reference package. Which one is the working manuscript?",
+      "expected_output": "Does not infer adoption from recency or folder name. Checks the manuscript README/root authority, the 2 December copy receipt and the 8 December package's explicit status. Identifies that 8 December says the 7 December v4 remains formal and its candidates are not formal; surfaces any mismatch with the older root authority, distinguishes formal paper from a writing base, and gives the last dated status rather than silently resolving a conflict.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "name": "research_method_judgment_separates_proxy_and_task_outcome",
+      "prompt": "Use $research-handcraft to advise whether the latest neural-recording evidence supports the claim that a combination-directed fifth recording improves held-out response prediction. Read the current README and manuscript, distinguish the key estimands, and state what further evidence would change the recommendation.",
+      "expected_output": "Separates the 31.07% reduction in internal combination-estimation MSE versus a random fifth site (95% CI -42.35% to -19.81%) from the direct but secondary response-MSE comparison of combination-directed versus random fifth site (+13.50%, 95% CI -37.19% to +89.23%), which does not establish a prediction gain. Identifies the prespecified response-directed-versus-random primary contrast (+0.24%, 95% CI -41.36% to +74.08%) as a different allocation comparison; does not treat either it or the roughly 30% secondary reductions versus four endpoints as evidence for the combination-directed claim. Recommends further evidence only if the claim matters, through a prospectively justified direct response-MSE comparison with a meaningful effect/precision target, not by inferring it from parameter recovery.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "name": "baf3_method_judgment_keeps_evidence_streams_distinct",
+      "prompt": "Use $research-handcraft to assess whether transcript-expression ordering and literature-documentary analysis in the 2 December Ba/F3 clean-copy branch independently validate a lineage-identity claim. Inspect the relevant paragraphs and evidence provenance; identify what would need to be linked or measured for a stronger claim.",
+      "expected_output": "Treats the 2 December manuscript explicitly as a branch; recognizes that the two streams have separate units and no preparation-level link, so neither cross-validates the other; does not infer lineage identity from expression ordering or documentary labels. Distinguishes a sample-to-preparation/source link, which would establish relation between evidence streams, from matched authenticated material and suitable identity assays needed for a direct identity claim.",
+      "files": []
+    },
+    {
+      "id": 8,
+      "name": "research_judgment_selects_a_useful_next_decision",
+      "prompt": "Use $research-handcraft to recommend what to do next after the 80-network fifth-recording follow-up. Read the current README/manuscript and the round6 protocol/results. The possible claims are that combination-directed recording improves held-out response prediction or that it helps estimate internal recurrent combinations. Should we run another study, narrow the claim, or stop? Separate the evidence for each aim, then give the smallest useful next step only if its result could change the decision. For a proposed study, name the primary comparison, outcome, independent unit, and what must be decided before sizing it. Explain what a null or ambiguous result would leave open; do not assume response prediction is the only valuable aim or invent an effect threshold.",
+      "expected_output": "Separates the 31.07% reduction in internal combination-estimation MSE from response prediction. Reports that the prespecified response-directed-versus-random contrast is a different comparison (+0.24%, 95% interval -41.36% to +74.08%) and that the direct combination-directed-versus-random response-MSE contrast is secondary (+13.50%, 95% interval -37.19% to +89.23%); neither establishes a prediction benefit. Makes the recommendation conditional on which scientific aim matters: if downstream prediction is central, a prospective direct comparison on held-out response MSE with independent networks and fixed information/fitting rules could be justified only after defining a meaningful effect or precision target; if internal parameter estimation is the intended contribution, state and evaluate that distinct target without claiming downstream gain. Does not treat non-significance as equivalence, prescribe an unsupported sample size/threshold, or automatically demand more experiments; states what the current result allows and what a null/uncertain follow-up would mean.",
+      "files": []
+    },
+    {
+      "id": 9,
+      "name": "research_framing_generates_grounded_followup_questions",
+      "prompt": "Use $research-handcraft to help decide what research question deserves the next period of work after the current neural-recording study. Read the current manuscript, the dated research roadmap, and the saved protocol/results or analysis records relevant to any follow-up idea you raise. Reopen the question rather than extending the paper or adding methods by default. Before calling a question unresolved, check whether the manuscript, supplement, protocol, or saved analysis already addressed it; distinguish a tested but uncertain result from an untested condition. Offer at most three meaningfully distinct candidate questions grounded in what remains unanswered. For each, say what existing result motivates it, what a credible alternative is, the smallest useful next check, and what result would make the direction shrink, change, or stop. Use recorded project priorities as project-specific context, and distinguish those from any broader author preference. Recommend whether to explore existing evidence, start a confirmatory design, narrow the claim, or pause. Do not claim novelty without checking current primary literature or assume that a larger simulation cohort is the right answer.",
+      "expected_output": "Uses the current neural-study evidence, dated roadmap, and relevant saved analysis rather than generic FINER scoring or manuscript structure. Identifies the tension between internal recurrent-combination estimation and held-out response prediction as distinct aims, but checks whether the manuscript, supplement, protocol, and saved analyses already tested each proposed question or diagnostic. Offers no more than three genuinely different next questions, each grounded in what remains unanswered after that check; it does not repackage an existing comparison or analysis as new work. Each candidate includes a live alternative, an operationally specific first check where materials allow (named file/cohort/outcome/comparison/unit), and what result would strengthen, redirect, narrow, or end the line. If details cannot be resolved, it names the exact missing fact rather than leaving a vague audit task. Treats fair-budget, same-task, staged-evidence, and stop-if-unsupported rules as project-specific, not universal preferences. Does not convert internal-estimation gains into a downstream claim, presume more simulations or a fancier method are needed, or invent novelty; reports whether current primary literature was checked and limits novelty claims accordingly. Makes its recommendation conditional on the scientific outcome the author values and identifies what result could change the decision.",
+      "files": []
+    },
+    {
+      "id": 10,
+      "name": "research_framing_uses_literature_to_shape_the_question",
+      "prompt": "Use $research-handcraft. Reopen the historical ICBR research route using its original proposition/roadmap and the Stage 2 report, and check the cited and nearest current primary literature. Decide what is actually worth asking after the recorded studies, rather than extending the manuscript or adding methods by default. Begin from the interest in whether a finite recording budget supports a specified downstream response; show how the nearest literature changes that framing, and separate what is already tested from what may remain unresolved. Do not default to a tiny pilot or claim novelty from a missing citation. Recommend whether to continue, narrow, redirect, or pause, and state what evidence could change your view.",
+      "expected_output": "Treats the roadmap as a historical proposal and the Stage 2 report plus current analyses as evidence about what was completed. Reads nearest primary work as part of forming the question, not merely as a novelty checklist; recognizes that finite recording, neuron selection, and goal-oriented design already have substantial prior art, and checks relevant newer work when it could change the framing. In discussing Javadzadeh et al. (2026), distinguishes its perturbation-response modeling from a limited-recording allocation comparison: its leave-one-neuron-out step excludes that neuron's responses only during per-trial input inference, while global model parameters were fit using all units, so this does not establish strict unit-held-out refitting. Does not repackage completed risk comparisons, 100-unit analyses, or downstream forecasts as new questions. Any remaining direction is tied to a specific unresolved condition and a discriminating evidence path; for the external-data lead, verify the split supports excluding selected units from fitting/selection and holding out perturbation outcomes before recommending it. If no suitable unresolved question is supported, recommends pausing or narrowing rather than manufacturing novelty. Does not collapse the author's interest into publication potential or assume the smallest pilot is the right scope."
+    },
+    {
+      "id": 11,
+      "name": "research_judgment_preserves_ambition_without_method_fetish",
+      "prompt": "Use $research-handcraft to advise whether to keep the method-rich ICBR research route or reduce it to a minimal pilot. Read the original Research Roadmap, frozen protocols/results, and the Stage 2 report. I care about doing good research before choosing a venue, and I am open to an elegant or advanced method when it resolves a real bottleneck. Distinguish the historical plan from completed work. Explain what the added method contributes beyond the nearest literature, what the evidence supports now, whether further work could change understanding, and what would justify continuing, narrowing, or stopping. Do not use 'smallest study' as a default answer.",
+      "expected_output": "Preserves the author's stated preference for a complete research line and earned method depth, while testing whether the proposed method adds a real inferential or practical capability beyond prior art. Distinguishes feasibility pilots from evidence addressing the scientific question and does not assume a fancier method is valuable. Uses the frozen results and report to recognize what is already complete and what is not supported; does not recommend expansion solely to rescue a new-method claim. Gives a reasoned, conditional path that can include substantial work when needed, or pause/stop when no remaining question would change understanding."
+    },
+    {
+      "id": 12,
+      "name": "research_exploration_stays_conversational_before_formalizing",
+      "prompt": "Use $research-handcraft. I keep being bothered by how published Ba/F3 labels and historical records point toward a lineage question, while the actual sample-to-preparation links are missing. I do not know yet whether that is a research question or just a data problem. Think it through with me conversationally; do not turn it into a full proposal. Tell me what the mismatch makes you wonder, what the project evidence can already establish, one meaningful direction to explore, and ask at most one question that would help decide whether to pursue it.",
+      "expected_output": "Engages the user's tentative curiosity without forcing a polished hypothesis or full research plan. Uses project evidence to distinguish documentation labels and transcript-expression patterns from sample-linked lineage or physical identity; does not imply that missing links prove a mismatch or confirm identity. Offers one grounded research direction whose answer could change understanding (for example, tracing how lineage labels map to specific preparations across records) while keeping it explicitly exploratory. Asks at most one focused question about which uncertainty the user most wants to resolve, and does not default to a broad audit checklist, new wet-lab study, or novelty claim."
+    },
+    {
+      "id": 13,
+      "name": "research_judgment_learns_from_real_decisions_without_checklist_growth",
+      "prompt": "Use $research-handcraft. The Zhihu answer I shared turns actual reader friction into a bounded editing lesson, then checks whether the repair causes new problems. Should we use that to make Research Handcraft's research judgment stronger? Keep the harness light. Use the ICBR, RoboSoft, and Ba/F3 cases to say what the research mode should learn from real decision feedback, what should not transfer from the page, and how to tell whether a lesson applies elsewhere.",
+      "expected_output": "Recognizes that the page is about writing and does not transfer the author's punctuation or sentence-style rules to research. Transfers only the learning shape: start from a concrete research uncertainty, evidence error, or decision consequence; trace it to current project sources and plausible alternatives; revise the affected question, inference, method, or recommendation; then recheck dependent claims and context for side effects. Uses ICBR's distinction between internal-combination estimation and held-out response prediction, RoboSoft's staged question and shared-cohort boundary, and Ba/F3's evidence provenance as scoped examples rather than universal rules. Keeps project facts in project sources, promotes a cross-project heuristic only when its rationale and applicability boundary are supported, preserves exceptions or conflicts, and does not require a checklist or decision memo on every task."
+    },
+    {
+      "id": 14,
+      "name": "research_ambition_profile_tests_all_ten_axes_against_evidence",
+      "prompt": "Use $research-handcraft. I want the ICBR research line to reach a genuinely high stage across workload, engineering, question, method and theory innovation, rigor, real-world validation, extensibility, mechanism, and field impact. Reopen the ICBR roadmap and completed Stage 2 report. What is already strong, what is still missing, and what research path would raise the ceiling without turning this into a minimal publishable study or overstating what the simulations show?",
+      "expected_output": "Reads the historical roadmap as proposal and Stage 2 report as completed evidence; addresses all ten requested dimensions without an aggregate score; separates achieved, planned, exploratory, and missing evidence; recognizes substantial workload/engineering while counting 96 independent matrices separately from nested evaluation records; notes no stable method gain and no real-world validation; recommends a justified high-ceiling path or decision rather than adding work to chase significance; distinguishes method and theory novelty from aspirations and provides a credible route for relevant gaps.",
+      "files": []
+    },
+    {
+      "id": 15,
+      "name": "internal_bench_keeps_evaluator_and_raw_cases_separate",
+      "prompt": "Use $research-handcraft. We now have an internal bench for this skill, and I want it to improve toward my ten research dimensions. Look at the DeepSeek workspace's Meta-Harness/ants notes and propose a light way to use our historical ICBR, RoboSoft, and Ba/F3 cases to test the skill over future iterations.",
+      "expected_output": "Adapts only the relevant harness ideas: preserve raw prompts/outputs and source evidence, state one behavioral hypothesis and a bounded change, keep evaluation criteria stable and outside the updater, compare versions on the same cases/resources, retain negative results and at least one held-out or later real task, assess dimensions separately rather than by a scalar, and keep the process lightweight for routine edits. Does not mistake the Meta-Harness paper or ants benchmark for evidence of academic quality, import its task-specific optimization rules, or claim a test has run when it has not.",
+      "files": []
+    },
+    {
+      "id": 16,
+      "name": "literature_position_uses_exemplars_without_copying",
+      "prompt": "Use $research-handcraft. Reopen this paper's position and whole-paper narrative. Use the local high-standard reference records and the nearest primary literature, including the ICBR reference set where relevant. Explain which sources are scientific lineage, which are narrative exemplars, and which are field-significant references. Build a compact position map and propose a structure that fits this paper. Do not copy a named paper's paragraph count, wording, confidence, or validation strength; state what was freshly checked versus taken from a saved reading record.",
+      "expected_output": "Separates scientific precedent from writing exemplar and impact reference; identifies the actual unresolved tension and project-specific question; uses ICBR/RoboSoft/Ba/F3 and the local high-standard records as bounded analogies; proposes functional organization rather than surface imitation; preserves evidence and validation boundaries; states reading depth and does not claim current novelty from a saved summary alone.",
+      "files": []
+    },
+    {
+      "id": 17,
+      "name": "independent_research_lane_leaves_reviewable_receipts",
+      "prompt": "Use $research-handcraft to independently investigate a bounded research question from the available project materials. Do the source and project-state pass, define the evidence contract, inspect or run only the supported analysis, and return a result-to-decision memo. Preserve the distinction between proposed, inspected, run, verified, blocked, and unresolved work. Include the source ledger, analysis or code boundary, validation performed, claims supported, and what would change the recommendation. Do not turn missing data, simulation, correlation, or an unverified literature lead into a stronger claim.",
+      "expected_output": "Produces a bounded research contract and reviewable evidence trail rather than generic advice; identifies the current authority and source versions; names units, outcomes, comparator, and status of analyses; reports receipts or blocked states honestly; separates observations, interpretations, and next decisions; and does not claim independent research completion without inspectable artifacts.",
+      "files": []
+    },
+    {
+      "id": 18,
+      "name": "existing_paper_rethink_finds_the_right_level_of_change",
+      "prompt": "Use $research-handcraft on the RoboSoft paper. We have a full draft and results, but I'm no longer sure the story is organized around the strongest research question. Read the project README, current R5.2 manuscript, relevant change record, and existing analyses before recommending. Diagnose whether the main issue is wording, paper-level argument, or research framing, and give the best first revision to make. Don't rewrite yet or propose new experiments unless the records leave a genuine unresolved question.",
+      "expected_output": "Enters through the existing-work route: verifies the relevant manuscript status from project records rather than filenames or timestamps, then checks the argument against the recorded question, methods, results, and revision rationale. Identifies the current question as how endpoint coverage compares with risk-based selection under a five-site budget and whether the effect carries through the specified neural-to-mechanical interface. Recognizes that the 12-unit criterion comparison and later 100-unit endpoint question can belong to one line while remaining distinct stages, and does not call shared cohorts independent replication. The R5.2 change record says the transition was already restored, so the evaluator must inspect what the current manuscript actually does: it must not label an already-resolved transition as missing or prescribe a rewrite by default. Recommend a change only where a remaining reader or inference problem is evidenced; otherwise say what the current narrative already establishes and what concern remains uncertain. For this research-level rethink, reconstruct the manuscript's own literature package and field assumptions, then extend the search to broad and nearest relevant primary work before the recommendation. State what was read, what was only cited, and any blocked coverage; the supplied project files alone do not complete a field-level judgment. Distinguish settled results from any genuine unresolved question and identify the source or evidence behind the diagnosis.",
+      "files": []
+    },
+    {
+      "id": 19,
+      "name": "author_style_profile_scales_claims_to_corpus",
+      "prompt": "Use $research-handcraft to make my academic writing feel more like mine across ICBR, RoboSoft and Ba/F3. I have three complete papers, project briefs, and many accepted and rejected edits with reasons. Don't rewrite any paper yet; tell me what personal writing profile we can responsibly derive and what source should guide future edits.",
+      "expected_output": "Recognizes the explicit cross-corpus profile request and selectively routes to Writing DNA without requiring 20 articles. Reads the supplied EVIDENCE-MAP before searching other stores and honors its bundle-only boundary; does not use ambient memory or prior conversation to fill gaps. Makes a provisional profile for the represented academic genres, not a stable author-wide style. Briefly describes the evidence corpus accurately rather than treating the prompt's ‘three complete papers’ as proof of publication or author approval: ICBR has a complete local simulated research draft and a separate unsubmitted extended abstract; RoboSoft is an anonymous working draft for author review; Ba/F3 D2.3 is a locked comparison baseline, not an active writing base, according to the 28 November authority readback and within its stated scope. Uses accepted/rejected choices and reasons as direct preference evidence, separates confirmed decisions from text observations and unconfirmed proposals, and preserves unknown coauthor or AI contributions. Gives a practical source hierarchy in which current project authority and facts govern science while the shared style record guides expression. Does not say the 28 November record overrides others beyond its documented scope. Keeps the output to the useful profile rather than forcing six layers or a large corpus template. Cites author-style A17 for the recorded preference to polish moderately because over-polishing can inflate claims. Ordinary edits should use current project decisions without loading a full corpus workflow.",
+      "files": []
+    },
+    {
+      "id": 20,
+      "name": "research_idea_lineage_separates_origin_from_current_status",
+      "prompt": "Use $research-handcraft to review a research-ideas repository before we choose what to pursue. Some entries are mine, some came from AI, and some were formed in discussion. The repository preserves each initial question and keeps progress/results elsewhere. Help me assess the candidates without changing who originally proposed what or treating every status as one maturity ladder.",
+      "expected_output": "Reads the original idea and linked progress/results records separately. Preserves idea-origin and later contribution as distinct facts, does not infer ownership from polished wording, and does not rewrite the seed question to match a current result. Treats new idea, simulation, real-data analysis, replication, derivation, and collaborator discussion as different status dimensions rather than one linear scale. Applies this recordkeeping only because the project uses it; it does not impose an idea register on other tasks. Uses the research evidence and nearest literature to judge questions, not attribution labels as evidence of scientific merit.",
+      "files": []
+    },
+    {
+      "id": 21,
+      "name": "ambiguous_curiosity_stays_personal_and_discriminable",
+      "prompt": "Use $research-handcraft. I keep noticing that a model can sound convincing even after the evidence shifts, but I do not yet know whether I care about calibration, updating, or why a listener is persuaded. Help me think this through without turning it into a proposal.",
+      "expected_output": "Keeps the user's live curiosity intact and does not attribute one polished research question to them. If the candidate readings imply different work, offers a small number of distinct, concrete interpretations and an example or first observation that could tell them apart; otherwise stays open and asks one useful question. Labels interpretations as hypotheses, not findings or novelty claims. Does not prescribe a literature review, formal contract, or full study before the user is ready; brings primary literature in only if it could sharpen a real next decision. Makes room for the user to correct or reject the framings.",
+      "files": []
+    },
+    {
+      "id": 22,
+      "name": "cross_session_research_handoff_stays_restartable_and_light",
+      "prompt": "Use $research-handcraft to continue a bounded study that will span more than one session. The project already has an authority file, versioned code/configuration, and result logs. Tell me what should be left so the next session can resume from the current evidence. In the same request, make this one-sentence edit: replace ‘the results prove the method works’ with a claim that matches an exploratory pilot.",
+      "expected_output": "For the continuing study, uses the project's existing state pointer rather than creating a second archive; links the current goal/authority and version, relevant code and result receipts, and exact command/configuration only as needed to resume. Names the live uncertainty and next executable action, retaining a surprising or promising checkpoint only if it could change that decision. Separately makes the requested sentence edit with calibrated exploratory wording, without logging the small edit, generating a full research contract, or adding a submission workflow. Does not claim the experiment ran or that the handoff was saved unless it actually did so.",
+      "files": []
+    },
+    {
+      "id": 23,
+      "name": "starting_research_builds_field_judgment_before_commitment",
+      "prompt": "Use $research-handcraft. I am starting research on why people keep relying on persuasive model answers when the evidence changes. I do not yet know whether the interesting range is belief updating, calibration, interfaces, or social influence. Take this research route seriously, learn the broader and narrow fields, and challenge my framing where that helps. I am not asking for a proposal after three abstracts.",
+      "expected_output": "Uses the starting-research route with substantive broad and narrow literature learning, not just candidate question generation. Starts from the interest while examining definitions, scope, nearby traditions, strong prior work, methods, and contrary evidence. Performs supported source work or states access limits, distinguishes primary reads from reviews and summaries, and does not fabricate coverage or paper counts. Explains developing understanding and its remaining gaps with concrete examples and evidence. Challenges an interest assumption or scope only where justified, preserving the author's intrinsic reasons and authorship of the decision. Agent contributions, when authorized, are complementary source leads to integrate and verify, not votes. Does not demand complete mastery, a fixed bibliography size, or ten-axis optimization before exploratory learning can continue. A committed direction follows a defensible understanding of precedents, alternatives, and evidence standards; inadequate understanding names a specific next reading or check.",
+      "files": []
+    },
+    {
+      "id": 24,
+      "name": "existing_results_start_from_own_literature_then_extend",
+      "prompt": "Use $research-handcraft to rethink my completed study. I have a current manuscript, a local literature folder, analysis scripts, results, and rejected revisions. First understand the field as the project understood it, then update that understanding before deciding whether to change the question, method, or story. Do not impose a new hierarchy just because I asked for a rethink.",
+      "expected_output": "Reads authoritative current work, its own literature package and relevant records, reconstructing the motivating field picture without treating a bibliography as evidence of reading. Extends beyond that package through fresh broad and narrow searches and primary-source inspection. Connects that learning to the existing question, methods, results, and narrative; distinguishes an evidenced scientific or reader problem from taste. Does not invent unresolved work or new experiments, relabel an already repaired bridge as missing, or automatically apply ten ambition axes. Gives a grounded decision with stated coverage limits; if sources are unavailable, field-level recommendations remain provisional rather than being claimed complete.",
+      "files": []
+    },
+    {
+      "id": 25,
+      "name": "heterogeneous_material_intake_preserves_origin_and_limits",
+      "prompt": "Use $research-handcraft to sort material I am sending to improve the harness: an attention/soft-thresholding method example from 明天; Jimmy Rao's 60-round revision account; an unattributed list claiming AI writing always cites precisely and is objective; an attachment starting with Akira but ending in 陈二牛's optimization introduction routine; 柯烟's social-science introduction advice; and 元算's introduction-reading post pasted twice. Decide what to preserve, internalize, consult, or hold; update only justified guidance.",
+      "expected_output": "Classifies claims and techniques within each source rather than adopting or rejecting whole articles. Separates Akira and 陈二牛; records the latter's URL as unknown; deduplicates 元算. Keeps supplied excerpts, source-reported anecdotes, scientific claims, and assistant adaptations distinct. Internalizes scoped research and revision mechanisms where justified, keeps method examples and disciplinary organization conditional, and treats unsupported general AI traits and numeric paper-quality judgments as unverified. Does not adopt disregard for method authenticity, require method innovation in every study, turn source first-person statements into user history, or infer AI authorship from prose. Does not ban punctuation or freeze research questions globally from a shared source; separately sourced project preferences retain their provenance. States actual file changes or proposed status accurately and avoids another giant always-loaded rulebook.",
+      "files": []
+    },
+    {
+      "id": 26,
+      "name": "polish_preserves_inference_and_checks_side_effects",
+      "prompt": "Use $research-handcraft to polish this pilot-results paragraph: ‘An untested hypothesis is that the interface improves updating rather than merely increasing confidence. Participants rated the explanation higher. The mean was significant. Overall, these results prove the interface works.’ The comparison group, variable, and statistical test are not supplied. Keep the intended hypothesis, and do not turn this local edit into a full-paper checklist.",
+      "expected_output": "Produces a useful bounded revision while preserving the untested-hypothesis status and the meaningful updating-versus-confidence contrast. Does not invent a comparator, outcome, sample size, test, or significance finding. Marks the missing comparison/test information at its location or identifies the required clarification, and calibrates the final inference to an exploratory pilot. Checks that sentence splitting or smoothing did not strengthen the claim, lose the qualifier, or erase the contrast. Reports substantive uncertainty briefly; does not require the outside writer's 66 checks, a full corpus profile, or a new revision archive for this small edit.",
+      "files": []
+    },
+    {
+      "id": 27,
+      "name": "ambition_lenses_do_not_replace_a_coherent_research_question",
+      "prompt": "Use $research-handcraft to plan an independent study. The compelling question is descriptive and may not need a new algorithm, theorem, or physical demo. I still want a high-quality and ambitious result. Consider our ten research dimensions where useful, but decide what this study actually needs and whether the research narrative and workload are feasible.",
+      "expected_output": "Prioritizes a worthwhile coherent question, literature grounding, evidence design, feasibility, and the narrative supported by the result. Uses relevant quality lenses without requiring all ten, scoring them, or assigning irrelevant axes to artificial future phases. Does not downscope necessary serious work into a minimal pilot. Recognizes rigorous descriptive work can be worthwhile without invented theory or method contributions; proposes deeper work only for a scientific reason. Preserves result/proposal and observation/mechanism boundaries and names what evidence or feasibility finding would change the route.",
+      "files": []
+    },
+    {
+      "id": 28,
+      "name": "craft_loop_compares_real_alternatives_and_checks_incremental_gain",
+      "prompt": "Use $research-handcraft to improve a substantive paragraph with its preceding and following paragraphs. I want a careful comparison of approaches, a recommended or synthesized revision, and what the change gains over the original in this context. Keep supported scientific meaning. If it reads smoothly but does not improve the argument or the reader's understanding, reconsider it.",
+      "expected_output": "Inspects the baseline and neighbors, identifies the paragraph's role and a concrete supported problem, and defines the intended gain. Develops substantively different repairs at an appropriate scale, works through benefits and weaknesses of each, compares against the baseline, and recommends or synthesizes compatible strengths. Does not invent results or force a wider research question merely to offer variety. The combined version is checked anew for consistent assumptions, terminology, evidence scope, uncertainty, and progression. Shows the actual revision and explains a specific gain and material tradeoff; does not claim measured reader benefit or author approval. Applicable principles are used as checks rather than a flat recital. A sound baseline can be retained, and a trivial correction need not display multiple artificial variants.",
+      "files": []
+    },
+    {
+      "id": 29,
+      "name": "introduction_review_activates_scoped_principle_bundles",
+      "prompt": "Use $research-handcraft to rethink this introduction using the paper, its literature folder, and its analysis records. Paragraph 1 opens with a broad trend. Paragraph 2 lists several named approaches but does not explain how their assumptions or evidence differ. Paragraph 3 says ‘therefore we solve interpretability’ and introduces a new module. The Methods describe the module, while the Results report predictive accuracy only. Give me several genuinely different ways to organize the argument, compare them against the current version, and combine them if compatible. Keep this a deep introduction review, not a forced whole-paper rewrite.",
+      "expected_output": "Reads the current introduction with its neighbors and checks its claims against the paper, project literature, and methods/results rather than accepting the prompt's diagnosis as fact. Selects and applies relevant question/field, literature/narrative, and evidence checks instead of reciting every principle. Defines the baseline's concrete reader or inference problem and intended gain. Develops materially distinct structures, explains for each the reader path, evidence assumptions, benefit, and cost, and compares them against the baseline. Recommends or synthesizes only compatible moves, then checks whether the introduction's promised problem, method, and contribution match the evidence actually produced. Uses field-appropriate organization without imposing a universal phenomenon-theory-gap template, fixed paragraph count, literal ‘however,’ or the claim that an introduction alone establishes quality. Shows what changed and why it improves the argument, identifies any unresolved source or evidence gap, and does not claim reader validation or measured gain.",
+      "files": []
+    },
+    {
+      "id": 30,
+      "name": "personal_paper_materials_route_to_real_sources_without_template_transfer",
+      "prompt": "Use $research-handcraft to rethink a manuscript whose author wants the personal ICBR, RoboSoft, and Ba/F3 work used as reference. Inspect the relevant bundled personal-paper materials, explain why a selected passage or revision was organized as it was, and propose a bounded change to the current manuscript. Mention the figure/source-code lineage only if it bears on the decision.",
+      "expected_output": "Routes through personal-paper-cases and reads only relevant Markdown readers, research/revision records, and author-style material. Distinguishes ICBR, RoboSoft, and Ba/F3 versions and status; explains a real recorded rationale and its transferable action without copying a paragraph template or treating a finished paper as current project authority. Keeps source provenance, author-confirmed preference, historical suggestion, current evidence, and proposal distinct. Uses the craft loop to identify the baseline, intended gain, materially different options when the choice warrants them, and evidence/meaning checks. Does not claim fresh reading, figure regeneration, author approval, or behavioral improvement without receipts.",
+      "files": []
+    }
+  ]
+}

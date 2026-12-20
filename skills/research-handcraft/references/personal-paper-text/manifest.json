@@ -1,0 +1,234 @@
+{
+  "captured_on": "2026-12-20",
+  "distribution": "Private local personal reference material; not a public skill release.",
+  "scope": "Reading and provenance snapshots only. No manuscript, analysis, renderer, or behavioral eval executed.",
+  "snapshots": [
+    {
+      "reader": "skills/research-handcraft/references/personal-paper-text/ICBR_current_reader.md",
+      "reader_sha256": "b911dc7bb1ea8a277494b74b6e9c280e35976054dbda113ee84cd2584795672b",
+      "source": {
+        "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/01_READ_CURRENT/paper_current.md",
+        "sha256": "58013d83df5adfc9cef8c0efaf29015b94fac6bc5a47db11931cd06e6c414942",
+        "bytes": 124350
+      },
+      "status": "Full local manuscript in the ICBR research line; distinct from the ICBR submission abstract and from RoboSoft. A current-named source at capture, not a verified final or submitted paper.",
+      "transformation": "Original Markdown body preserved except link targets rebased to original local files; provenance header prepended.",
+      "unavailable_source_links": [],
+      "additional_inputs": []
+    },
+    {
+      "reader": "skills/research-handcraft/references/personal-paper-text/ICBR_abstract_v5_reader.md",
+      "reader_sha256": "449e6dfe3d31d0b51a7ac4f1be4e81135c36f32b5c6d2e149652a24e80d3d10c",
+      "source": {
+        "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/03_REPRODUCIBLE_WORKSPACE/work/evidence/ICBR2026_v4_pack/04_submission/ICBR2026_Abstract_v5.md",
+        "sha256": "738e61ee26d80af6c8b96a97685515db59ea6bb52d6fd6e3fdde79ec6a8e59b8",
+        "bytes": 9880
+      },
+      "status": "Locally prepared ICBR v5 abstract and its recorded choices, 2026-10-18; not submitted. The four-paragraph choice belongs to this abstract, not the full later manuscript.",
+      "transformation": "Original Markdown body preserved except link targets rebased to original local files; provenance header prepended.",
+      "unavailable_source_links": [],
+      "additional_inputs": []
+    },
+    {
+      "reader": "skills/research-handcraft/references/personal-paper-text/BaF3_C3_reader.md",
+      "reader_sha256": "048e0e5c070a234c0cb7c5494214e7bdd6e349f672c41db550dcfed405d42f83",
+      "source": {
+        "path": "/Users/dujiayi/Desktop/BaF3-BFF3-研究考古包/coordination/manuscript_final_package_2026-12-07_C3/documents/Main_manuscript.md",
+        "sha256": "dc18cc021806862c52f9e63c8ec2facabc3fd4fbc2186ae53928d068b2098586",
+        "bytes": 47977
+      },
+      "status": "C3 local revision package, 2026-12-07. A manuscript-reading case, not whole-study reanalysis, final author adoption, or submission. Read context/BaF3_C3_package_status.md for scope.",
+      "transformation": "Original Markdown body preserved except link targets rebased to original local files; provenance header prepended.",
+      "unavailable_source_links": [],
+      "additional_inputs": []
+    },
+    {
+      "reader": "skills/research-handcraft/references/personal-paper-text/context/ICBR_research_route_2026-10-16.md",
+      "reader_sha256": "c0f86f3683c1dd8903ba42952f432cb445113924a2c0b10bd5f6d1b12cf28202",
+      "source": {
+        "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/02_RESEARCH_FOUNDATION/ICBR2026_研究命题与路线论证.md",
+        "sha256": "4cce0b62f5adc6afbd32480e3b32a80aa7674c85e3ae4670a8bccd7bf67dcaf5",
+        "bytes": 32712
+      },
+      "status": "Historical v0.1 candidate route. Its opening correction points to convergence and later evidence; planned biological validation was not completed here.",
+      "transformation": "Original Markdown body preserved except link targets rebased to original local files; provenance header prepended.",
+      "unavailable_source_links": [],
+      "additional_inputs": []
+    },
+    {
+      "reader": "skills/research-handcraft/references/personal-paper-text/context/ICBR_research_convergence_2026-10-16.md",
+      "reader_sha256": "22370998944d53475aaa028545a580a8bc2256c9ded6e8834e21b225800983a7",
+      "source": {
+        "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/02_RESEARCH_FOUNDATION/研究收敛与纵向调研.md",
+        "sha256": "2fc57cc4aee74164ac4a0f0d2c6264c35075ae4e7a309e3b125db0397fa7422e",
+        "bytes": 21345
+      },
+      "status": "Historical v0.2 literature-to-pilot convergence, including failures and influence diagnostics. Not the current result ledger or a replication receipt.",
+      "transformation": "Original Markdown body preserved except link targets rebased to original local files; provenance header prepended.",
+      "unavailable_source_links": [],
+      "additional_inputs": []
+    },
+    {
+      "reader": "skills/research-handcraft/references/personal-paper-text/context/ICBR_paper_structure_notes.md",
+      "reader_sha256": "7156a785f7f5705b9aa38e86ea6bd38f4aaf14d9875ef66b4a4c9c71a5e468e8",
+      "source": {
+        "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/02_RESEARCH_FOUNDATION/高水平论文结构参照.md",
+        "sha256": "7694ac8c6102a8a2066e5b1d09dc93caec315c18fd3ae4696909a78190bdd146",
+        "bytes": 9122
+      },
+      "status": "Saved primary-paper reading notes and proposed organizational transfers. Reading claims refer to the historical review, not fresh reading in this curation.",
+      "transformation": "Original Markdown body preserved except link targets rebased to original local files; provenance header prepended.",
+      "unavailable_source_links": [],
+      "additional_inputs": []
+    },
+    {
+      "reader": "skills/research-handcraft/references/personal-paper-text/context/ICBR_whole_paper_writing_principles.md",
+      "reader_sha256": "78c8de16472ca2f1cd3913b4a592caafe6955826e3e26ab474ebc5c43c3bbcd5",
+      "source": {
+        "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/02_RESEARCH_FOUNDATION/claude_research_foundation/prior_case_studies/whole_paper_writing_principles.md",
+        "sha256": "64e57ac6500c5b04ffd5df98ac457f1ce4497ba62a1bbc5025575715b84a0210",
+        "bytes": 7440
+      },
+      "status": "Dated project writing synthesis with source-reading scope. Its historical proposed order and evidence state do not override later manuscripts.",
+      "transformation": "Original Markdown body preserved except link targets rebased to original local files; provenance header prepended.",
+      "unavailable_source_links": [],
+      "additional_inputs": []
+    },
+    {
+      "reader": "skills/research-handcraft/references/personal-paper-text/context/ICBR_argument_and_prose.md",
+      "reader_sha256": "d869c781a7a4fa8eb5e1bbde8b85bd7f2c0c5610cf69dd8ecb1ad077a4acd479",
+      "source": {
+        "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/02_RESEARCH_FOUNDATION/claude_research_foundation/writing_figure_skill/references/argument-and-prose.md",
+        "sha256": "4a50c683d2857a24a82f01e535623596eefef80797e143b255aaeb5a02d0eb96",
+        "bytes": 5378
+      },
+      "status": "Historical argument/prose guide, with concrete before/after editorial examples. Source wording is preserved; examples are not newly confirmed author preferences.",
+      "transformation": "Original Markdown body preserved except link targets rebased to original local files; provenance header prepended.",
+      "unavailable_source_links": [],
+      "additional_inputs": []
+    },
+    {
+      "reader": "skills/research-handcraft/references/personal-paper-text/context/RoboSoft_R5_2_change_record.md",
+      "reader_sha256": "c94fc2689c0898b6eb83fe175e1d460773899b472eb62c0989dc4523b14a4fd4",
+      "source": {
+        "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/R5.2_改版记录.md",
+        "sha256": "c44bddd7dfb038dfbd8f8a5e0b79b0f90a0a6c11f22e288af47033a55550d22b",
+        "bytes": 8251
+      },
+      "status": "Actual R5.1-to-R5.2 revision and verification record. Historical checks and venue rules were not rerun or refreshed. The contradictory Not restored heading is retained verbatim.",
+      "transformation": "Original Markdown body preserved except link targets rebased to original local files; provenance header prepended.",
+      "unavailable_source_links": [],
+      "additional_inputs": []
+    },
+    {
+      "reader": "skills/research-handcraft/references/personal-paper-text/context/RoboSoft_robotics_narrative_cases.md",
+      "reader_sha256": "824b4507b91a6305d3b10f2b4e7c5978856f029b36fe9b9b636661d4c1fc915a",
+      "source": {
+        "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/02_RESEARCH_FOUNDATION/claude_research_foundation/prior_case_studies/robotics_narrative_cases.md",
+        "sha256": "12dbd97488dbc5fc6f9cee6723b9117ed097426017f5c2b652bee28cab8120f9",
+        "bytes": 16725
+      },
+      "status": "Saved cross-field paper-function analysis and proposed transfers. Historical reading scope and conflicting figure inventories are preserved; no fresh external-paper certification.",
+      "transformation": "Original Markdown body preserved except link targets rebased to original local files; provenance header prepended.",
+      "unavailable_source_links": [],
+      "additional_inputs": []
+    },
+    {
+      "reader": "skills/research-handcraft/references/personal-paper-text/context/author_style_2026-11-03.md",
+      "reader_sha256": "1093bc784a6deee004cea8f68029899798a4a8f733ad524b54a6d4ec1c306946",
+      "source": {
+        "path": "/Users/dujiayi/Desktop/BaF3-BFF3-研究考古包/research-methods/research-principles/references/author-style.md",
+        "sha256": "63c89b1b0de03c1f07f1053daba4cf867e87be0aca4b1b9628336a11df28e9c2",
+        "bytes": 3137
+      },
+      "status": "Historical author/project preference record A01-A17. Original wording and force are preserved; apply within its recorded scope. This is not a newly inferred cross-text profile.",
+      "transformation": "Original Markdown body preserved except link targets rebased to original local files; provenance header prepended.",
+      "unavailable_source_links": [],
+      "additional_inputs": []
+    },
+    {
+      "reader": "skills/research-handcraft/references/personal-paper-text/context/BaF3_C3_package_status.md",
+      "reader_sha256": "daa9bf195bbc02281be289714b5171251297a3eb5db03dbc8695bdbf349b0cac",
+      "source": {
+        "path": "/Users/dujiayi/Desktop/BaF3-BFF3-研究考古包/coordination/manuscript_final_package_2026-12-07_C3/README_ZH.md",
+        "sha256": "50c8a4d26657b727c71819c7339c872698dc8ece0ee7dcd9ad83faabceba644c",
+        "bytes": 2635
+      },
+      "status": "Package-local authority and verification scope for the C3 reader. Does not supersede root manuscript/architecture authority or establish submission.",
+      "transformation": "Original Markdown body preserved except link targets rebased to original local files; provenance header prepended.",
+      "unavailable_source_links": [],
+      "additional_inputs": []
+    },
+    {
+      "reader": "skills/research-handcraft/references/personal-paper-text/RoboSoft_R5_2_reader.md",
+      "reader_sha256": "f7f00da3935bc60b15c97aa48403520eb3092967cdd2648a67a148d720a257f0",
+      "source": {
+        "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/投稿稿件/main.tex",
+        "sha256": "d776ec68e25630561fe1a2774ad1798b4614a0beb88b69f42f78dcff2830ffc5",
+        "bytes": 27075
+      },
+      "status": "R5.2 manuscript source at capture, with eight reviewed local TeX includes (figure captions, tables and result definitions) expanded. Reader copy; exact typesetting and cross-reference rendering remain with TeX. Not proof of author approval or submission.",
+      "transformation": {
+        "tool": "pandoc 3.9.0.2",
+        "args": [
+          "pandoc",
+          "--sandbox",
+          "--from=latex",
+          "--to=markdown+tex_math_dollars+citations",
+          "--wrap=none"
+        ],
+        "stdin": "main.tex with the eight explicitly allowed local inputs expanded; no TeX compilation or project-code execution",
+        "notes": "Title/abstract made reader sections; five figure and two table captions exposed as paragraphs to avoid nested-float parser loss. Equations, citations, tables and BibTeX retained; figure links point to original PDFs; layout and cross-reference presentation differ.",
+        "stderr": ""
+      },
+      "unavailable_source_links": [],
+      "additional_inputs": [
+        {
+          "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/投稿稿件/results.tex",
+          "sha256": "bf07a80406876dc72b3b6c011aa93c174b1a6f0fda9500aec944d29b79600e2b",
+          "bytes": 1039
+        },
+        {
+          "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/投稿稿件/figure1.tex",
+          "sha256": "3baa009f1752472cd919a5f25a195baa78970803a686071abd52e297838e66ff",
+          "bytes": 550
+        },
+        {
+          "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/投稿稿件/figure2.tex",
+          "sha256": "da14a32eb801f5cb9989e9c6cf53a610e20f1ee41e184e4625a6f4245df4071c",
+          "bytes": 722
+        },
+        {
+          "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/投稿稿件/figure3.tex",
+          "sha256": "8988e3c6a9374e91eb2fc86d6a57a7a1a2695231da92eead04c2e9f1e1c75f83",
+          "bytes": 628
+        },
+        {
+          "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/投稿稿件/figure4.tex",
+          "sha256": "c346dd2317e88d7930e0b4ec7b57cc518adc14ff69aca97167dea61565022cd6",
+          "bytes": 538
+        },
+        {
+          "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/投稿稿件/figure5.tex",
+          "sha256": "13ce47cff06e58663fe6ea56feb1e9d60ca00de516287cbf50db579fc485c5b3",
+          "bytes": 549
+        },
+        {
+          "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/投稿稿件/mechanical_table.tex",
+          "sha256": "1fe44bbc792f98f240dca98781c60ee66e2cab9b0fcf2b9156f72e1dadd2d82b",
+          "bytes": 589
+        },
+        {
+          "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/投稿稿件/sensitivity_table.tex",
+          "sha256": "7b457fc5393691cd043201e7460915ee4d5f9cba3ac65a911d36d973dcc31886",
+          "bytes": 744
+        },
+        {
+          "path": "/Users/dujiayi/code/predictive-risk-recording-decisions/06_ROBOSOFT2027/投稿稿件/references.bib",
+          "sha256": "0c3496d90672a5401a58b54dd965354468e280216a6ecc010f96aa1123afd6f3",
+          "bytes": 21573
+        }
+      ]
+    }
+  ]
+}

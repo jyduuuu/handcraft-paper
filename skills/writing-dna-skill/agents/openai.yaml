@@ -1,0 +1,7 @@
+interface:
+  display_name: "Writing DNA"
+  short_description: "Build a sourced profile from writing choices"
+  default_prompt: "Use $writing-dna-skill to analyze my confirmed writing choices and selected texts, with scope and source evidence."
+
+policy:
+  allow_implicit_invocation: true
